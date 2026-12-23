@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "seq": 1,
+ "packs": [
+  {
+   "id": "winter_premiere",
+   "version": 1,
+   "url": "packs/winter_premiere-1.zip",
+   "size": 310999,
+   "sha256": "05b613251cd42d557b10e2a58abde89c6a4df1c13dabbd16a2503bfc3a960fa7",
+   "min_app_version": 56,
+   "auto": true,
+   "title": {
+    "en": "Winter Premiere",
+    "pt_BR": "Estreia de Inverno"
+   }
+  }
+ ],
+ "disabled": [],
+ "generated": "2026-12-10T14:15:12Z"
+}
